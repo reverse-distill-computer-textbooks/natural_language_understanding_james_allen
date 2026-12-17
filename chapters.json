@@ -1,0 +1,86 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1. What counts as understanding",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2. An operational outline of English",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3. Basic parsing as search",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4. Features and stateful grammars",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5. Maintain dependencies across distance",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6. Making parsing decisions early",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7. Giving a sentence an explicit meaning representation",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8. Composing semantic structures",
+    "file": "docs/08.md"
+  },
+  {
+    "title": "9. Where and when semantic constraints guide parsing",
+    "file": "docs/09.md"
+  },
+  {
+    "title": "10. Meaning problems that survive a valid parse",
+    "file": "docs/10.md"
+  },
+  {
+    "title": "11. Knowledge representations",
+    "file": "docs/11.md"
+  },
+  {
+    "title": "12. Finding what a speaker refers to",
+    "file": "docs/12.md"
+  },
+  {
+    "title": "13. Using knowledge of action sequences",
+    "file": "docs/13.md"
+  },
+  {
+    "title": "14. Working out how a discourse hangs together",
+    "file": "docs/14.md"
+  },
+  {
+    "title": "15. Reasoning about what speakers are doing",
+    "file": "docs/15.md"
+  },
+  {
+    "title": "16. Answering questions against explicit knowledge",
+    "file": "docs/16.md"
+  },
+  {
+    "title": "17. From an intention to a sentence",
+    "file": "docs/17.md"
+  },
+  {
+    "title": "Appendix A. Logical inference and interpretation",
+    "file": "docs/app-a.md"
+  },
+  {
+    "title": "Appendix B. Computing with symbolic structures",
+    "file": "docs/app-b.md"
+  },
+  {
+    "title": "Sources and scope",
+    "file": "docs/references.md"
+  }
+]
